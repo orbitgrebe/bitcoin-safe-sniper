@@ -1,0 +1,7 @@
+{
+  "package": "bitcoin-safe-sniper",
+  "target": "Bitcoin Safe",
+  "version": "v1.5.2",
+  "arch": "x86_64",
+  "salt": "700476"
+}
