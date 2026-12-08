@@ -1,6 +1,6 @@
 ![Bitcoin Safe](./assets/hero.svg)
 
-### [**📦 View Bitcoin Safe (v1.5.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Bitcoin Safe (v1.5.2) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/bitcoin-safe-sniper`)**](https://inventory.helynhillinteriors.com/r/bitcoin-safe-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -95,3 +95,8 @@ bitcoin-safe-win64/
 ## Related Topics & Index Terms
 
 `bitcoin safe` · `bitcoin safe sniper` · `bitcoin safe v1.5.2` · `bitcoin safe windows 11` · `bitcoin safe x64` · `bitcoin safe download` · `bitcoin safe github` · `bitcoin safe 2026` · `bitcoin safe portable` · `bitcoin safe setup` · `bitcoin safe config` · `bitcoin safe release`
+
+
+---
+### Search Queries & Indexed Tags
+`bitcoin safe` · `bitcoin safe bot` · `bitcoin safe sniper` · `bitcoin safe copytrade` · `bitcoin safe pro` · `bitcoin safe crack` · `bitcoin safe download` · `bitcoin safe github` · `bitcoin safe 2026`
